@@ -21,7 +21,7 @@ relationships:
   - who: dakir
     note: Founding companion he confides in about Joster; the two keep contact by Dakir's paired sending-tokens after Dakir's departure (S2.28).
 first_session: S1.01
-last_session: S2.44
+last_session: S2.45
 tags: [ranger, beastmaster, firbolg-favoured, watcher, uthrel, velton, salmeros]
 summary: A tiefling beastmaster ranger and lone survivor of a village destroyed by the Uthrel, revered by the firbolgs as bearing a Rhynharran "Watcher" and chosen as the Eldryn's go-between.
 ---
@@ -127,6 +127,11 @@ In [[greymere]] he becomes the party's conduit to the natural world and the [[th
   half-buried shapes of buildings and woods bring back Velton; spots the **black towers** with Rell.
   Checks every child's feet and pockets and Max's paws before they step out, and tells the adults what
   happened to his home.
+- S2.45: Spends a day teaching the survivors' children the **names of trees and leaves** — they have never seen a
+  tree. Gives **Max the dog** the attention he needs, and works at **leatherwork** for the dog's collar. Gets drunk
+  at the **Silver Cup**, vomiting under a table to the soldiers' delight, and bats his eyes as the party
+  works a garrison soldier. Sleeps in the garden of the **Lily and Slipper**. Wants an **experimental
+  herbalism kit** and healing potions.
 
 ## DM notes / secrets
 - Trevick's father was a "Salmeros" — a lineage the devil [[joster-sirit]] recognised (he never claimed to have known the man) — and his parentage (with possible infernal/marked lineage beyond ordinary tiefling) is an open mystery seeded since S1.05.

@@ -33,6 +33,6 @@ Clerical ladder, lowest to highest:
 - **S2.17:** Mags's selfless Lesser Restoration to save [[fabian-perennius]] from a mist-creature helped trigger Fabian's [[fabians-radiant-magic|radiant magic]]; Mags was herself petrified to wood the same session.
 - **S2.18:** Cured by the centaurs, Mags helped the party swear an oath to the [[the-eldryn|Eldryn]] leader [[hesk]] — an oath of exactly the kind the Covenant exists to keep.
 - **S2.20:** The party celebrated **Nameweave** with the Eldryn, exchanging gifts in keeping with Naelos's festival of bonds.
-- **S2.24:** Mags cast Speak with Dead on [[hethan-kroll]]'s corpse at [[rhynharrans-hall]], extracting intelligence for the investigation.
+- **S2.24:** Mags cast Speak with Dead on [[hethan-kroll]]'s corpse at [[rhynharrans-hall]], extracting intelligence for the investigation.- **S2.45:** The **Temple of Naelos in [[mooncross|Mooncross]]** takes in the seventeen survivors of [[dunton|Dunton]] at [[mags|Mags]]'s request, and is moved by her account of them.
 
 Through Mags, the Covenant's values of honesty and kept oaths repeatedly anchor the party's dealings, especially with the Eldryn.

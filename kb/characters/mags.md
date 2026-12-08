@@ -21,7 +21,7 @@ relationships:
   - who: caspian-talon
     note: She tolerates his impiety and senses his evasiveness; they grudgingly come to get along.
 first_session: S1.05
-last_session: S2.44
+last_session: S2.45
 tags: [cleric, naelos, gnome, underdark, diplomat, nameweave, petrified]
 summary: A centuries-old gnome cleric of Naelos and the party's blunt, pragmatic moral anchor, who threads diplomacy between Greymere and the Eldryn and is briefly petrified into wood.
 ---
@@ -183,6 +183,11 @@ She deliberately times the party's diplomacy around **Nameweave** (a holy day of
   and throws the grub in the water. Keeps Mothrigg and then Rell alive.
 - S2.44: Travels with the convoy, quieter than usual after the parasite, and comes out of the
   Stonehunger with them.
+- S2.45: Practises **rhythmic gymnastics** on the road. In **Mooncross** takes the survivors to the **Temple of Naelos**,
+  tells the clergy the truth that matters and no lies, leaves **Max the dog** with the children, and tells the
+  villagers a priest can send word. Her **divination bones** give even odds on going to Crownspire. At the **Silver
+  Cup** she casts **Enhance Ability** on herself and Fabian, supplies **weapons-grade gnomish brandy**, and uses the
+  **[[the-handlet|Handlet]]** to take a garrison soldier's saving throw so that he remembers nothing of what he said.
 
 ## DM notes / secrets
 - Her undead-tinged bone shard (a Naelos relic of her own bones) keys the infernal "half in this world and half of another" doors in the Shifting Library (S2.08) — a detail worth remembering for her nature/longevity.

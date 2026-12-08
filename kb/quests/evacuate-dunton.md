@@ -5,7 +5,7 @@ title: Evacuate Dunton
 status: resolved
 priority: main
 opened_session: S2.39
-last_updated_session: S2.44
+last_updated_session: S2.45
 involves_characters: [mags, caspian-talon, fabian-perennius, rell-aetris, trevick, the-provost, the-high-priest, kithri, hawk, the-patrol-commander, the-witch]
 involves_locations: [dunton, the-ossuary, the-plain, the-keep]
 factions: []
@@ -96,6 +96,12 @@ everything**: let the villagers leave, give us an easier way out, and **you coul
 In S2.40 they dropped that plan and left without asking.
 
 ## Progress log
+- S2.45: **Settled.** The survivors, still in shock — they lost **well over half their number** — and cold, but
+  stoic, reach **Mooncross** on the 6th. They do not want to return to the Mirrowen; their first concern is
+  **winter**. [[mags|Mags]] takes them to **the Temple of Naelos** and tells the clergy they are refugees from the
+  Mirrowen, traumatised and with skills, without the whole story. The temple is moved, and will do all it can that they **survive the
+  winter and find a place to thrive**. **Max the dog** stays with the children. **Olo Halfkettle** may train as a
+  guard. A priest can send word to the party.
 - S2.44: **Out.** An hour and a half from the caves, the witch rides back to ask whether the party
   means to betray Lae'ethorian. **Caspian** promises silence and **Fabian** gives his word; in return
   she offers **[[the-witchs-road|her road through the Feywild]]**. Fabian heals Olo's ankle with a
@@ -150,8 +156,8 @@ In S2.40 they dropped that plan and left without asking.
   the routes; the party splits five ways on run, negotiate or leave, and agrees to petition Greyface.
 
 ## Leads / next steps
-- **What becomes of them?** Seventeen villagers and the dog are in the wilderness of Kalredor, with
-  [[mooncross|Mooncross]] the nearest city. The DM has asked what the party means to do next.
+- **Check on them.** The seventeen and the dog are with the Temple of Naelos in [[mooncross|Mooncross]]; a priest can
+  send word.
 - **Their silence.** Caspian suggested ways to stop the villagers ever speaking of Lae'ethorian. Most
   of them do not know who he is.
 

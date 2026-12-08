@@ -94,6 +94,10 @@ summary: The party finds the Korrathian Furnace Brood probing the Uthrel incursi
   across its range, and the Brood may want one of them. [[mags|Mags]] counters that
   [[the-golden-courtyard|the courtyard]] may already **be** the thing. The party commits to going
   deeper, which takes it further from [[jorrith-potter|Jorrith]] and the report still owed.
+- S2.45: Fabian recalls **two cult locations** the party was to hunt, somewhere near [[offendale|Offendale]]; the DM
+  says the place they are bound for is **by the river in Offendale**, reached by airship from Mooncross via
+  Bridgemarch or Dunloren. [[krolls-map|Kroll's map]] has **no mark in Kalredor**, though one lies near its
+  border. [[rell-aetris|Rell]] puts the word out to smugglers.
 
 ## Open threads
 - What is the Furnace Brood's ultimate goal in probing the uthrel incursion? (They were sent to find if it "left a trace," not established as its cause — per Speak with Dead they do not know who caused it.)

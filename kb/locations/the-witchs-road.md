@@ -67,6 +67,6 @@ seventeen survivors of [[dunton|Dunton]] use it, in return for their word not to
   through. Those who guard against the uthrel would be horrified to know it exists.
 - **The party now knows of a hidden crossing near the war frontier**, and promised the witch to say
   nothing of Lae'ethorian. Nothing was asked about the road itself.
-- **What are the black towers?** Caspian means to ask the witch by Sending.
+- **What are the black towers?** Caspian Sent the witch word of the military buildings (S2.45); her whole reply was a curt "Interesting."
 - **The road is also her way out.** She told the party plainly that they could destroy her wards and
   trap her below.

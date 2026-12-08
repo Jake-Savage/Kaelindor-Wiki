@@ -183,6 +183,9 @@ Six of the surviving children lost a parent, and Daisy Thorngage lost both.
 - **S2.44:** The seventeen survivors and Max **leave the Stonehunger** by the witch's road through the
   Feywild and come out in the Stonemarch foothills of Kalredor. Olo Halfkettle, Tom Pruett and Max
   fight grokkens on the way; nobody else is lost.
+- **S2.45:** The survivors reach **Mooncross** and are taken in by **the Temple of Naelos**; Max stays with the
+  children. A shrine of Naelos stood in their old village before the Stonehunger. **Linden Calbrick** is a son of
+  **Rufus Tegg**, plain from his red hair.
 
 ## How Greyface reaches them (S2.39)
 [[the-ossuary|The Ossuary]] is close enough to walk in **about fifteen minutes**. When he wants

@@ -16,7 +16,7 @@ relationships:
   - who: caspian-talon
     note: Recognises something in his blood, offers to teach him necromancy, and is refused the price — they part on even terms.
 first_session: S2.36
-last_session: S2.44
+last_session: S2.45
 tags: [stonehunger, grommars-path, arena, dunton, undead, priest, puppet, ossuary, elves, exile, laeethorian, necromancy]
 summary: Lae'ethorian — a relative of Archon Thaloriel and vanished commander of the Elvish armies, alive and in exile beneath the Mirrowen, who works through borrowed corpses as "Greyface", the High Priest of Dunton.
 ---
@@ -281,6 +281,8 @@ elf**, not the grey-faced puppet; it is **Lae'ethorian**, and they know it. What
 - She says, amused, that he was **not happy** about the party taking back his *"cattle"*.
 - **The party promised silence.** Caspian and Fabian gave their word not to hunt him or send others
   after him — Caspian sincerely, **Fabian lying**. See [[lae-ethorians-return]].
+- **S2.45:** He had tried to recruit Caspian (S2.39), who refused; the party tells Chancellor [[oscar-wicklow|Wicklow]] that he lives. The DM says the point at which he
+  will come out on the surface is **a long way from the party** and that he will not pursue them.
 
 ## DM notes / secrets
 - **What he is willing to do.** [[mags|Mags]]'s Insight (21): **no aggressive intent and no interest in

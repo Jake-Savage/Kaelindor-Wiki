@@ -110,3 +110,4 @@ not as worried about that as he should be.
 - **The party was split on her (S2.43).** Caspian dislikes "allies of a sort"; Mags mistrusts her on principle;
   Rell reasons that she could have harmed him and did not, and that she keeps apart from the Keep, which
   Lae'ethorian does not.
+- **S2.45:** Caspian Sends her word of the **military buildings** the party saw beside her road. Her whole reply is a curt "Interesting."

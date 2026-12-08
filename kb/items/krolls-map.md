@@ -14,3 +14,5 @@ A crudely drawn map marking a series of sites tied to the [[the-uthrel|uthrel]] 
 
 ## History
 Recovered from [[hethan-kroll|Kroll]]'s locked box along with [[krolls-korrathian-contract|his Korrathian contract]] and [[amulet-of-proof-against-detection|a flawed amulet]] (S2.24). The party later handed the map over to Chancellor [[oscar-wicklow|Oscar Wicklow]] during their Bridgemarch audience; Wicklow took keen interest in it and kept it — notably while lying about not knowing of the uthrel (S2.26), making its custody a live suspicion.
+
+- **S2.45:** The DM confirms the map has **no mark in Kalredor**, though one of the marks is **quite close to its border**.

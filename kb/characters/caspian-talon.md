@@ -21,7 +21,7 @@ relationships:
   - who: shalfay
     note: Tower of Heaven employer and divination contact; Caspian still corresponds with him.
 first_session: S1.01
-last_session: S2.44
+last_session: S2.45
 tags: [scholar, wizard, divination, uthrel, vampire-suspicious, dragon-bones]
 summary: A coldly rational divination wizard obsessed with studying the Uthrel and dragon remains, who secretly dealt with the vampire Lucien and is evasive about what it cost him.
 ---
@@ -182,6 +182,12 @@ He is privately scornful of religion and rustic life, was raised somewhere "back
   them; she talks mostly to him, and he asks her **everything** about the road and the uthrel. Steps
   through first, studies the wards, maps what he can, and ends **exhausted** until the long rest. Means to send her a
   message about the black towers. Casts Leomund's Tiny Hut for the children.
+- S2.45: **The party's telephone.** Spends his spells on **Sending** each morning: the witch (telling her of the military buildings by her road; she replies only "Interesting"), Quintus, Livia, their mother,
+  Lucius, Fabian's riding instructor, Rell's family and, on the 5th, **Chancellor Wicklow**, to whom he reports that
+  Lae'ethorian lives. Refuses to send to more blood relatives. Says his own parents are **goat farmers, with two
+  mothers**, and he has not spoken to them for some time. Buys a **Mindspike** through Rell's contacts. In
+  Mooncross he goes to the **opera**, talks to wizards and hears the first rumours about the Perennius family;
+  he has a college invitation for the 7th.
 
 ## DM notes / secrets
 - Caspian's solo dealings with [[lucien]] are a deliberate hole in the party's knowledge. He went alone to a powerful vampire and came back shaken, and his "book made me resistant to charms" explanation does not convince [[mags]]. What passed between them is unresolved and worth keeping ambiguous.

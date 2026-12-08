@@ -5,8 +5,8 @@ title: Lae'ethorian's Return
 status: active
 priority: side
 opened_session: S2.44
-last_updated_session: S2.44
-involves_characters: [the-high-priest, the-witch, rell-aetris, caspian-talon, fabian-perennius]
+last_updated_session: S2.45
+involves_characters: [the-high-priest, the-witch, rell-aetris, caspian-talon, fabian-perennius, oscar-wicklow, mags]
 involves_locations: [the-ossuary, the-witchs-road, mooncross]
 factions: []
 tags: [lae-ethorian, thal-mirrith, elves, war, necromancy, uthrel, promise]
@@ -34,6 +34,8 @@ party not to betray him, and her road out was the price of their answer.
   actually do something."* He supplied the necromantic ward-stones for [[the-witchs-road|her road]].
 - **He is going up by another way.** The DM said that had the party lingered on the surface by the
   caves, they might have met him there.
+- **He will surface far from the party (S2.45).** The DM says the characters know the place he will come out is a
+  long way off, and that even with powerful magic he is not going to chase them.
 
 ## The promise
 - **Rell argued he should be reported**: wanted for many terrible things, with power that has grown
@@ -42,10 +44,19 @@ party not to betray him, and her road out was the price of their answer.
   to stop the villagers speaking too.
 - **Fabian gave his word** that they would not hunt him or send others after him. **He was lying.**
 - The witch would have preferred all of it to be true.
+- **S2.45: the party tells Chancellor [[oscar-wicklow|Wicklow]] anyway.** Caspian's Sending reports that they
+  discovered Lae'ethorian alive, that he nearly killed them, that another elf identified him, and that he
+  spoke at length about vast necromantic power. Rell argues that had they not, and he succeeded, he would win the
+  war; Mags thinks it may be what Naelos wants. Wicklow replies that he appreciates the report and trusts
+  "recruitment efforts" were rebuffed — Lae'ethorian had tried to recruit Caspian, who refused. The party counts this as telling the authorities. The witch had asked them not to betray him, and Caspian had promised
+  silence about him.
 
 ## Progress log
 - S2.44: Opened. The witch rides back to ask whether the party will betray Lae'ethorian, defends him,
   and lets them out of the Stonehunger by her road in return for their word.
+- S2.45: The party reports to Wicklow. The DM clarifies that the place where Lae'ethorian will come out on the
+  surface is **a long way from the party**, and that he will not be chasing them. Kroll's map has no mark in
+  Kalredor, though one lies quite close to its border.
 
 ## Leads / next steps
 - **Mooncross and the Ridgeway.** The party is near the old pass into the elvish lands, in the League's
@@ -58,3 +69,6 @@ party not to betray him, and her road out was the price of their answer.
 - **What will he propose at court, and will it be well received?**
 - **Will the party keep its word?** Caspian meant it; Fabian did not; Rell argued against it.
 - **Does the witch hear of it if they don't?**
+- **Has the party broken its word?** Caspian promised silence; Fabian lied; Rell argued for reporting him. They
+  have now told Wicklow.
+- **Why did Wicklow expect Lae'ethorian to try recruiting the party?** He had tried — Caspian refused in S2.39 — and Caspian told Wicklow so.
