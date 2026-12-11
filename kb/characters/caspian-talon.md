@@ -221,5 +221,5 @@ He is privately scornful of religion and rustic life, was raised somewhere "back
 - **S2.46 — his own account.** Caspian tells the party he is **not a vampire** but that his old master, a
   vampire, **has had an effect on him**; that he **needs to feed on dreams every couple of days** to function fully,
   and survives without; and that he has **masked his traces** all his life. The DM confirms he is **a dhampir**, and that **his feeding is what exhausted [[dakir|Dakir]]** in S2.25.
-  **Rell** recalls that Caspian once tried to persuade the last vampire he met, [[lucien|Lucien]], to kill himself — **a
-  canon event** (an out-of-game reminder, the DM says, but it happened).
+  **Rell** recalls that **he himself** once tried to persuade [[lucien|Lucien]], the last vampire the party met, to kill
+  himself — **a canon event** (an out-of-game reminder, but it happened).

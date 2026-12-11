@@ -33,7 +33,7 @@ Lucien is framed as an afflicted "good man" rather than a simple monster. He use
 - S2.03: Revealed via Harrington's letters and Bartholomew's confession as a vampire and conspirator against Torston.
 - S2.04: Detains [[caspian-talon]], who slipped away to meet him.
 - S2.05: Leaves the city with [[bartholomew-crane]], releasing the detained [[caspian-talon]]; his now-empty lair (with Damar's clothing and identity mementos) is searched.
-- S2.46 (recalled): [[caspian-talon|Caspian]] tried to persuade him to kill himself when they met — a **canon event**, confirmed by the DM.
+- S2.46 (recalled): [[rell-aetris|Rell]] tried to persuade him to kill himself — a **canon event**, confirmed by the DM.
 
 ## DM notes / secrets
 - **Lucien fled and was never slain**, so the "vampire hunt" yields no reward. What he did to/with [[caspian-talon]] during the wizard's secret captivity is a deliberate unknown — Caspian's "book made me resistant to charms" story is suspect.

@@ -195,7 +195,7 @@ Morally, Rell is the party's harshest realist. He is bitter that the party "danc
   on **petty thefts** and fences them, clearing **480 gold's worth**; no one suspects him. **Deeply wounded** by
   Caspian's dream-feeding — his people hold their thoughts very close, and he has woken exhausted more than
   once — and says he does not forgive him; notes Caspian became more cautious after Rell offered to read his mind.
-  Recalls that Caspian once tried to convince **the last vampire he met to kill himself**.
+  Recalls that **he** once tried to convince **[[lucien|Lucien]], the last vampire the party met, to kill himself** — a canon event.
 
 ## DM notes / secrets
 - **The "wizard" identity is a guise.** Rell is officially known as a wizard and deliberately never names a subclass. In truth he is an **Aberrant Mind sorcerer** (an "aberrant soul" sorcerer), masking his innate, aberrant power behind the studied respectability of wizardry — a concealment that fits the unsettling, many-eyed nature of the [[the-tir-van]].
