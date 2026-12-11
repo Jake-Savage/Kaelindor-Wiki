@@ -45,3 +45,10 @@ As a familiar, Theodore acts on Caspian's direction. Nameweave is noted (in Casp
   bones and aggressively maintained magic** coming from Dunton's direction — and, sharing
   [[caspian-talon|Caspian]]'s **older memories** of that magic, panics and has to be pulled back into
   Caspian's hood.
+
+## His namesake (S2.46)
+[[caspian-talon|Caspian]] tells [[fabian-perennius|Fabian]] and then the party that the rat is named for **Theodore, his
+boyhood friend** — *"a brother, though he was not"* — with whom he left home and apprenticed to a divination wizard,
+[[elora-chastain|Elora Chastain]]. He believed the friend killed; a book of hers published in **1562** shows he was
+alive afterwards. See [[find-theo]]. The rat was **one of the first spells Caspian learned**, and was a way of
+remembering him.

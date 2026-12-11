@@ -283,6 +283,10 @@ elf**, not the grey-faced puppet; it is **Lae'ethorian**, and they know it. What
   after him — Caspian sincerely, **Fabian lying**. See [[lae-ethorians-return]].
 - **S2.45:** He had tried to recruit Caspian (S2.39), who refused; the party tells Chancellor [[oscar-wicklow|Wicklow]] that he lives. The DM says the point at which he
   will come out on the surface is **a long way from the party** and that he will not pursue them.
+- **S2.46 — what the histories say.** The books in Mooncross's university library call him **the nephew of Archon Thaloriel** (confirmed) and say he was **raised to succeed him**, a **very powerful necromancer** and a **feared
+  enemy** on the battlefield who **disappeared long ago**. **The supposition is that he died** — unrecorded in battle,
+  of his own dark magic, or in elvish politics — though some think he is **deep in the Elenfain**. Caspian: every
+  book takes him for dead.
 
 ## DM notes / secrets
 - **What he is willing to do.** [[mags|Mags]]'s Insight (21): **no aggressive intent and no interest in
@@ -347,7 +351,7 @@ propaganda** all their lives — Mags's immediate verdict is unprintable. Is the
   had suspected"** is meant literally. **The party does not know this.** They took the remark for a
   compliment about reading habits and did not pursue it; Caspian has volunteered nothing, here or ever.
   **What Caspian is remains unexplained in the fiction** — but the working truth (DM) is that he is
-  **some kind of undead, most likely a dhampir**. That is what Greyface read on contact, what he meant
+  **a dhampir** (DM-confirmed, S2.46). That is what Greyface read on contact, what he meant
   by *"more in common,"* and what he means by Caspian's **"condition."** Does he have a name for it?
 - **He is despairing underneath it.** Explaining [[the-balance|his theory of magic]] he goes from
   animated to flatly **fatalist** — *"I made my peace with this a long time ago, and there's no point

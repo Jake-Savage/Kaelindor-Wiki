@@ -21,7 +21,7 @@ relationships:
   - who: valeria
     note: His sister, an aberration-scholar he expects to envy his reaching the Mirrowen first.
 first_session: S1.05
-last_session: S2.45
+last_session: S2.46
 tags: [bard, crownspire, fame-seeking, radiant-magic, golden-lute, sunblade]
 summary: A vain, fame-seeking bard and seventh son of a Crownspire dynasty who hungers to be the hero of an epic tale, and who manifests a new golden radiant magic after a selfless act by Mags.
 ---
@@ -176,6 +176,14 @@ His defining motivation is legacy and museum-fame: as a boy he stood beneath the
   Temple of Naelos, asks for a **Naelos collar** for the dog, charms the officers at the **Silver Cup** under
   Mags's Enhance Ability, and keeps the Perennius name out of it. Paints the bone swarm; plans to see an
   **antiquarian** about the dragon crown. Drunk, wants to tell "the mayor" about the bad elf.
+- S2.46: **Sells the dragon crown.** With Mags, takes it to the antiquarian **[[burlington-longfoot|Burlington Longfoot]]**,
+  wearing it into the shop; spots **tile fragments** like those in the courtyard's temple chamber; bargains
+  Longfoot from 2,800 to **3,200 gold** and sells, being cut off from his bank account and doubting Crownspire
+  would deal with him. Tests the crown first: not a blanket bonus; easier in Draconic. Insists his family cannot be
+  arrested — "protective custody" — but wants to go to Crownspire. **Steals Caspian's book** from the university by a
+  Magic Mouth, a false errand in his sister Valeria's name, and a swap, earning **a favour** from Caspian. Hurt and
+  amused by Caspian's dream-feeding: his best work is done in dreams. Argues a "buy five, get five" fare, with Mags's
+  Enhance Ability, and gets the fifth ticket at half price; means to question the airship crew about Crownspire.
 
 ## DM notes / secrets
 - Fabian's [[fabians-radiant-magic|radiant magic]] (S2.17) is unexplained in-world — an emergent power tied to selfless/heroic resonance, an active open thread.

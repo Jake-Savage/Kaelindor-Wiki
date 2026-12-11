@@ -22,6 +22,7 @@ The party has never visited Crownspire, yet it looms over several plot threads. 
 - [[quintus-perennius|Quintus Perennius]] (earlier recorded as Quintus Palaveus) — brother of [[fabian-perennius]] (who is himself the seventh son of a Crownspire dynasty); the Furnace Brood's mercenaries are sent here to him (S2.25).
 
 ## Events here
+- S2.46: An antiquarian says **many First Empire artefacts** have been found **in and around Crownspire**; see [[the-first-empire]]. The party books airship passage there.
 - S2.45: The party hears that Fabian's brother Quintus is held in the Citadel and his family out of favour; see [[the-perennius-affair]].
 - S2.05: The airship route out of Bridgemarch is established as running through Mooncross to Crownspire.
 - S2.25: The party learns the Furnace Brood pays [[hethan-kroll|Kroll]] via a Crownspire bank and that its mercenaries are dispatched here to Fabian's brother Quintus Palaveus.

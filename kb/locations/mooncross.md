@@ -7,7 +7,7 @@ region: Kalredor
 connected_to: [the-mirrowen, crownspire, bridgemarch]
 status: active
 first_session: S2.05
-last_session: S2.45
+last_session: S2.46
 tags: [city, league, kalredor, elves, airship, ridgeway, war-frontier]
 summary: A large League city in Kalredor, the most Elvish-influenced of them all, near the old Ridgeway pass into the elvish lands — and the nearest city to where the party came out of the Stonehunger in S2.44.
 ---
@@ -71,6 +71,18 @@ at least until the 7th.
   drink; a **gnomish bar**; and **the Lily and Slipper**, a fancy inn next to the opera, with a garden.
 - **Temple of Naelos.** A big temple, whose clergy take in the survivors; see [[evacuate-dunton]].
 - **A news-sheet** exists; it had nothing on the Perennius family when Caspian read it.
+
+## The shop and the university (S2.46)
+- **Burlington Longfoot's shop**, in a respectable quarter, sells **old and peculiar things**, with **no obviously
+  strong magic**; the party sells him the [[the-dragon-crown|dragon crown]] for **3,200 gold**. See
+  [[burlington-longfoot]].
+- **The university** has a **vast library**, on many subjects, larger than the Tower of Heaven's but with less of
+  concentrated rare texts. Its **librarians** will fetch books for students, and are **not to be bribed**. Caspian,
+  who has friends from the opera, is **escorted out** and **not welcome** after trying to steal a book.
+- **Airships.** The next to Crownspire leaves **mid-morning on the 8th**, **200 gold a head**, a **fixed price**;
+  the **ticket seller** gave the party the fifth ticket at half price, being in a hurry to get home. The ships
+  have **a magic-nullifying field** aboard that **stops active spells**, so a **magical disguise fails once aboard**. **Postage is
+  dear** on the ships.
 
 ## DM notes
 - **Kalredor** is spelled as in [[trevaryn]]; the transcripts give Calredor, Calradore, Calridor and

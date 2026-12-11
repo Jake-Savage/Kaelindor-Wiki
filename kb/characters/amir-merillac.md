@@ -16,6 +16,7 @@ Amir Merillac is named in one of three Furnace Brood instruction-scrolls the par
 
 ## Appearances
 - S2.27: Named in the first recovered Furnace Brood scroll (Kroll's orders).
+- S2.46: [[caspian-talon|Caspian]] says **"Amar"** — taken by the DM to be Merillac — **frequented [[elora-chastain|Elora Chastain]]'s parties** and was one of the lesser-known of her circle, **"not a particularly good man."** His manor is on the river in Offendale, **not far from her house**.
 
 ## DM notes
 Spelling transcribed from a spoken recap — provisional. His allegiance and the Brood's suspicion are what the scroll states, not independently confirmed.

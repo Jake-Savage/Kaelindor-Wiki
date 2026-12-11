@@ -15,6 +15,7 @@ Offendale is a region named in the Furnace Brood instruction-scrolls recovered i
 - **Fairfield** — a town reached south by water; near [[amir-merillac]]'s manor.
 - **The Tangles / Meroen** — an area in northern Offendale on the route to [[greywatch]].
 - **Dunloren** — a stop on the airship route after Bridgemarch (S2.45); the place the party is bound for lies **by the river** in Offendale, and is about as quick to reach by water from either Bridgemarch or Dunloren.
+- **[[elora-chastain|Elora Chastain]]'s house (S2.46)** — at the **edge of the forest**, west of Dunloren, **not far from [[amir-merillac|Merillac]]'s manor** on the river; Caspian says she is a vampire.
 
 ## DM notes
 Place names transcribed from a spoken recap — provisional spellings.

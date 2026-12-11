@@ -38,6 +38,10 @@ does not answer, his siblings answer strangely, and the party learns he is held 
 ## Progress log
 - S2.45: Opened. The Sendings; the Citadel; the gossip at Mooncross; the soldier at the Gate; the party
   keeps the family name out of the city.
+- S2.46: Fabian insists his family cannot be arrested — they are "in protective custody" — and that Crownspire may not
+  deal with him; he sells the dragon crown in Mooncross for 3,200 gold. The party buys five airship tickets to
+  Crownspire for the next morning and decides **all roads lead there**. Fabian means to question the airship's crew,
+  fresh from the capital. The airship's **magic-nullifying field stops active spells**, so a magical disguise would fail aboard.
 
 ## Leads / next steps
 - **Reach someone not of the blood** who will know. Fabian's riding instructor is the only one so far.

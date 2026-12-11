@@ -349,7 +349,7 @@ crushing whatever has no "place."
   Thalparaneth's ways, who the *"him"* was that he risked his life to make listen — and **what he
   would do if he learned the party knows his name**.
 - **[[the-high-priest|Greyface]] has read [[caspian-talon|Caspian]]'s blood — and the party has no
-  idea.** (Working truth, DM: Caspian is **some kind of undead, most likely a dhampir**.) What he found by touching the bare skin is the **undead quality** in it, unexplained since
+  idea.** (Confirmed by the DM in S2.46: Caspian is **a dhampir**.) What he found by touching the bare skin is the **undead quality** in it, unexplained since
   S2.07. *"We have a little more in common than I had suspected"* is literal. **What the commonality
   is, and what he now takes Caspian for, are open** — as is what he does about it, given that he said
   in the same breath that the temptation to keep them was quite strong.

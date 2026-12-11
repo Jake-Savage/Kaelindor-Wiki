@@ -33,6 +33,12 @@ identified and worn, turns its wearer's thoughts toward **Draconic** — [[fabia
 catches the Draconic word rising to mind ahead of the common one. Whoever the regalia was made for, it
 was made by people for whom Draconic was the language of the head as well as of the inscription.
 
+## S2.46: the First Empire
+[[burlington-longfoot|Burlington Longfoot]] tells the party of the **[[the-first-empire|First Empire]]**: an empire
+of **dragons and their humanoid dragonkin subjects**, five or six thousand years old, with a dragon god and
+priests. He thinks the [[the-dragon-crown|crown]] priestly. Whether the legends of the dragon-touched and the
+dragonkin are the same people is **not stated**.
+
 ## Open questions
 - **Were the courtyard's builders the dragon-touched?** Height, script, subject and regalia all point
   the same way, but nothing states it.

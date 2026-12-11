@@ -7,7 +7,7 @@ region: the-mirrowen
 connected_to: [the-stone-river, kethrans-fold]
 status: active
 first_session: S2.32
-last_session: S2.33
+last_session: S2.46
 tags: [kethrans-fold, stonehunger, ruin, murals, dragon, gold, underground, draconic]
 summary: A lavishly built courtyard off the stone river, no longer in its original position or orientation, with the rock pressing in on it, an archaic Draconic inscription on its gold dragon statue, and a warded cache of regalia beneath its northern portico.
 ---
@@ -63,6 +63,7 @@ remain. There are **no other exits**, though there plainly once were: the rock h
   cache. The party takes the
   [[the-draconic-regalia|regalia]], **restores the statue's facing and replaces the flagstone**, and
   leaves.
+- S2.46: Tile fragments in an antiquarian's shop in Mooncross **resemble the style** of the paintings and map in the temple chamber — the same way of drawing buildings and people — and came from a **submerged complex in southern Trevaryn**. See [[the-first-empire]].
 
 ## DM notes
 - **Two separate suppositions, both the party's.** (1) That the [[the-stonehunger|Stonehunger]]

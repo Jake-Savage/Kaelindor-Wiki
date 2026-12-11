@@ -83,8 +83,7 @@ strengthen slightly as they do. When the guardians fail, the sheltered souls pas
 carries them for as long as she remains whole, conscious and faithful. She sheltered **seven**.
 ## Open questions
 - **What is Caspian's "condition"?** Unexplained in the fiction; Greyface has now referred to it twice
-  in front of the party and Caspian has explained nothing. **Working truth (DM): he is some kind of
-  undead, most likely a dhampir** — which is why Greyface thinks it might protect him. See
+  in front of the party and Caspian has explained nothing. **Confirmed (DM, S2.46): he is a dhampir** — which is why Greyface thinks it might protect him. See
   [[caspian-talon]].
 - **What does "almost halfway" mean**, and halfway to what?
 - **How many other strands are lost?** Greyface believes Thalparaneth's is not the only one.

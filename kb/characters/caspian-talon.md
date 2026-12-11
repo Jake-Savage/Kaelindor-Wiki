@@ -4,7 +4,7 @@ type: character
 title: Caspian Talon
 category: pc
 player: Cade
-species: Human
+species: Dhampir
 role: Divination Wizard
 status: alive
 home: unknown
@@ -21,7 +21,7 @@ relationships:
   - who: shalfay
     note: Tower of Heaven employer and divination contact; Caspian still corresponds with him.
 first_session: S1.01
-last_session: S2.45
+last_session: S2.46
 tags: [scholar, wizard, divination, uthrel, vampire-suspicious, dragon-bones]
 summary: A coldly rational divination wizard obsessed with studying the Uthrel and dragon remains, who secretly dealt with the vampire Lucien and is evasive about what it cost him.
 ---
@@ -188,6 +188,13 @@ He is privately scornful of religion and rustic life, was raised somewhere "back
   mothers**, and he has not spoken to them for some time. Buys a **Mindspike** through Rell's contacts. In
   Mooncross he goes to the **opera**, talks to wizards and hears the first rumours about the Perennius family;
   he has a college invitation for the 7th.
+- S2.46: **The library and the book.** At the university, reads on Lae'ethorian, the uthrel and dragon bones, takes
+  the names of dragon researchers, and finds a **book by his old master** with **Theodore** in it; tries to steal it, is
+  **escorted out**, and has Fabian get it for **a favour**. Tells Fabian, then the party, that he left home with
+  **Theodore** and apprenticed to a **divination wizard, [[elora-chastain|Elora Chastain]]**, a **vampire**; that Theodore was
+  killed, he thought; that he was **imprisoned and fled**; and that he **feeds on dreams** every couple of days, is
+  **not a vampire**, and has **masked his traces** all his life. Apologises to Rell and the party. Will not Send
+  to Theodore; Mags's Augury returns woe. Holds **Trevick's 640-gold share**. See [[find-theo]].
 
 ## DM notes / secrets
 - Caspian's solo dealings with [[lucien]] are a deliberate hole in the party's knowledge. He went alone to a powerful vampire and came back shaken, and his "book made me resistant to charms" explanation does not convince [[mags]]. What passed between them is unresolved and worth keeping ambiguous.
@@ -200,8 +207,8 @@ He is privately scornful of religion and rustic life, was raised somewhere "back
   anyone. **He does not know what was read, and nobody else knows it was read at all.** Note that this
   is a man who wears corpses and says he was *"educated in the principles of my craft from a very young
   age"* — and who immediately afterwards says the temptation to keep Caspian is **quite strong**.
-- **What Caspian is — working truth (DM).** Still **unexplained in the fiction**, and the party does not
-  know it. But he is **some kind of undead, most likely a dhampir**. That accounts for the undead blood
+- **What Caspian is — a dhampir (DM-confirmed, S2.46).** He told the party himself in S2.46 that he is not a
+  vampire but was marked by one. That accounts for the undead blood
   Mags tested in S2.07, for what Greyface read on contact in S2.38, and for the **"condition"** Greyface
   named twice in S2.39 as something that might **protect him from necromancy's cost** — and possibly
   for why he is already, in Greyface's words, *"almost halfway toward being able to practise no other
@@ -211,3 +218,8 @@ He is privately scornful of religion and rustic life, was raised somewhere "back
 - **He is "Ivana Moorhead" (DM-confirmed, S2.40).** The vampire-romance novels [[trevick|Trevick]] has
   been reading and handing out since S2.29 are Caspian's, under that pen name. Trevick knows — *"my
   friend's an excellent writer,"* he tells the halfling he gives one to.
+- **S2.46 — his own account.** Caspian tells the party he is **not a vampire** but that his old master, a
+  vampire, **has had an effect on him**; that he **needs to feed on dreams every couple of days** to function fully,
+  and survives without; and that he has **masked his traces** all his life. The DM confirms he is **a dhampir**, and that **his feeding is what exhausted [[dakir|Dakir]]** in S2.25.
+  **Rell** recalls that Caspian once tried to persuade the last vampire he met, [[lucien|Lucien]], to kill himself — **a
+  canon event** (an out-of-game reminder, the DM says, but it happened).

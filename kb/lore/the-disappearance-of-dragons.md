@@ -24,8 +24,16 @@ Roughly 300 years ago, dragons — which had never been common — began to disa
   recently, so the statue is not by itself evidence of great age — but the courtyard is old, and
   [[fabian-perennius|Fabian]] connects the regalia to legends of the
   [[the-dragon-touched|dragon-touched]]. **Nothing links any of this to the disappearance itself.**
+- **The Exodus (S2.46).** The books at Mooncross's university say the dragons **flew north** in **the Exodus**, over
+  **a few decades**, nearly all of them. Those that stayed were **young or sick** and **hid in caves**. Dragons
+  normally **ate their own dead**, so the bones of those who died after the rest had left **remained**; in the
+  old days people tried to **loot a dead dragon before the others ate it**.
+- **Dragon parts** — bone, scale, blood — are **very saleable**: **magic in its densest form**, with **a
+  distinctive flavour of its own**, as necromancy has. An **intact skeleton would be big news**; the authorities
+  would want to **protect or honour** the site, and some fear **what the dragons would think if they returned**.
+- The dragons of the First Empire may be unrelated; see [[the-first-empire]].
 
 ## Open questions
 - **Why did the dragons vanish?** No in-world explanation is established. [[dakir|Dakir]] explicitly asks whether the bones could tell him "more about what happened to the dragons" and whether any remain alive (Reflections, Dakir entry 15).
 - Is the disappearance connected to the source of Dakir's own draconic magic (quest [[dakirs-draconic-heritage]])?
-- Does it relate in time to the elves' war or the [[the-uthrel|uthrel]] entering the Feywild ~900 years ago? (Timelines overlap loosely.)
+- Does it relate in time to the elves' war or the [[the-uthrel|uthrel]] entering the Feywild (first noted around 1150)? (Timelines overlap loosely.)

@@ -42,7 +42,7 @@ A black, oily "moss" that is not moss keeps appearing wherever the Feywild touch
 ## Open threads
 - **What are the black towers** in the ruined Feywild?
 - **The witch's crossing near the Ridgeway** is a small but real weakness. Who else could find it?
-- **How did the uthrel enter the Feywild ~900 years ago, and is its return now connected to the elves leaving / the great eastern war?** It is feared as a weapon in that war.
+- **How did the uthrel enter the Feywild (first noted around 1150, S2.46), and is its return now connected to the elves leaving / the great eastern war?** It is feared as a weapon in that war.
 - **Who tampered with [[the-bright-gate]] to let it onto the Material Plane, and how did they master Eldryn-grade warding?** (See [[who-tampered-the-gate]].)
 - **Why is the [[the-furnace-brood|Furnace Brood]] investigating the incursion?** What was the "trace" Kroll was sent to find? (They probe it, but are not its established cause — even they do not know who caused it. See [[the-korrathian-conspiracy]].)
 - Why did [[oscar-wicklow]] lie about knowing of the uthrel, and what is his real interest in [[krolls-map]]?

@@ -21,7 +21,7 @@ relationships:
   - who: caspian-talon
     note: She tolerates his impiety and senses his evasiveness; they grudgingly come to get along.
 first_session: S1.05
-last_session: S2.45
+last_session: S2.46
 tags: [cleric, naelos, gnome, underdark, diplomat, nameweave, petrified]
 summary: A centuries-old gnome cleric of Naelos and the party's blunt, pragmatic moral anchor, who threads diplomacy between Greymere and the Eldryn and is briefly petrified into wood.
 ---
@@ -188,6 +188,13 @@ She deliberately times the party's diplomacy around **Nameweave** (a holy day of
   villagers a priest can send word. Her **divination bones** give even odds on going to Crownspire. At the **Silver
   Cup** she casts **Enhance Ability** on herself and Fabian, supplies **weapons-grade gnomish brandy**, and uses the
   **[[the-handlet|Handlet]]** to take a garrison soldier's saving throw so that he remembers nothing of what he said.
+- S2.46: With Fabian, visits **[[burlington-longfoot|Longfoot]]**; swears by Naelos that the crown was not stolen, judges **3,200** a
+  fair price and refuses to fleece him; tells him **the truth** (the Mirrowen) and stays to watch the crown over tea
+  and brandy, listening to his theories. Allows Fabian's fare haggle, with misgivings, by casting Enhance Ability.
+  **Had already guessed Caspian's secret** — from the blood she tested months ago and from people waking tired — and
+  tells him **there is no lesser evil**, and that they will **work on it**. Casts **Augury** (woe: a bleeding
+  left hand), stops it with Lesser Restoration, and says it means it **will cost**, and that they should go to
+  Crownspire and prepare. Plans to carry **free letters** on the airship.
 
 ## DM notes / secrets
 - Her undead-tinged bone shard (a Naelos relic of her own bones) keys the infernal "half in this world and half of another" doors in the Shifting Library (S2.08) — a detail worth remembering for her nature/longevity.

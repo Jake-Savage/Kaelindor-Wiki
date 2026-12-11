@@ -17,7 +17,7 @@ relationships:
   - who: trevick
     note: Comes to understand Trevick as one who has shed the trappings of humanity to live honestly.
 first_session: S1.05
-last_session: S2.45
+last_session: S2.46
 tags: [wizard, aberrant-mind-sorcerer, mind-magic, telepathy, tir-van, horizonborn, horizon-doors, masked, secretive]
 summary: A masked, reclusive Tir'Van who passes publicly as a wizard — secretly an Aberrant Mind sorcerer — whose lifelong search for the Horizon Doors makes him suspiciously excited when the party finds one — the tampered Bright Gate.
 ---
@@ -191,6 +191,11 @@ Morally, Rell is the party's harshest realist. He is bitter that the party "danc
   self**. Studies **[[korrathian|Korrathian]]**. In **Mooncross** he **slinks off** to find the thieves' underworld, puts the word out
   to **smugglers**, and waits to be approached; his contacts also find Caspian a Mindspike. Argues in
   the party that Wicklow should be told Lae'ethorian lives.
+- S2.46: His plan to smuggle goods to Offendale falls away with the change to Crownspire; spends the day
+  on **petty thefts** and fences them, clearing **480 gold's worth**; no one suspects him. **Deeply wounded** by
+  Caspian's dream-feeding — his people hold their thoughts very close, and he has woken exhausted more than
+  once — and says he does not forgive him; notes Caspian became more cautious after Rell offered to read his mind.
+  Recalls that Caspian once tried to convince **the last vampire he met to kill himself**.
 
 ## DM notes / secrets
 - **The "wizard" identity is a guise.** Rell is officially known as a wizard and deliberately never names a subclass. In truth he is an **Aberrant Mind sorcerer** (an "aberrant soul" sorcerer), masking his innate, aberrant power behind the studied respectability of wizardry — a concealment that fits the unsettling, many-eyed nature of the [[the-tir-van]].

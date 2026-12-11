@@ -3,10 +3,10 @@ id: the-dragon-crown
 type: item
 kind: artifact
 title: The Dragon Crown
-owner: fabian-perennius
+owner: burlington-longfoot
 status: held
 tags: [crown, draconic, regalia, enchantment, stonehunger, dragon-touched]
-summary: The tiered ceremonial crown from the draconic regalia — an enchantment that circumstantially sharpens charisma, and which turns the wearer's thoughts toward Draconic.
+summary: The tiered ceremonial crown from the draconic regalia — an enchantment that circumstantially sharpens charisma, and which turns the wearer's thoughts toward Draconic — sold to Burlington Longfoot in S2.46.
 ---
 
 ## Description
@@ -41,6 +41,19 @@ for someone **taller and more slender than a typical human**, which is the groun
 
 [[caspian-talon|Caspian]] passed it to Fabian on the judgement that he would get more out of it —
 and would suit it — than anyone else present.
+
+## Identified and sold (S2.46)
+[[burlington-longfoot|Burlington Longfoot]], a Mooncross antiquarian, examines it and judges it **genuine** and
+**remarkably well preserved**: **First Empire** work, **five or six thousand years old** (see
+[[the-first-empire]]), cut for **a head with draconic features**, probably **priestly vestment** for addressing a
+multitude, and probably **magical**, strengthening the voice and lending persuasive weight to those predisposed
+to honour the dragon god. It **adapts itself to its wearer**.
+
+[[fabian-perennius|Fabian]], having worn it for days, finds it **not a blanket bonus**: out in the street it
+just makes him look odd; under the right circumstances it would **amplify far more**, and it is **easier to
+channel in Draconic**, though it does not make people obey who cannot understand. The party sells it to
+Longfoot for **3,200 gold** — the most he could afford, the DM noting that **Crownspire might pay more**. The
+money is split five ways, **640 each**.
 
 ## DM notes
 - The Draconic drift is a **property of wearing it**, established the moment Fabian put it on and kept

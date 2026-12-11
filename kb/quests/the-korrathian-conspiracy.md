@@ -98,6 +98,9 @@ summary: The party finds the Korrathian Furnace Brood probing the Uthrel incursi
   says the place they are bound for is **by the river in Offendale**, reached by airship from Mooncross via
   Bridgemarch or Dunloren. [[krolls-map|Kroll's map]] has **no mark in Kalredor**, though one lies near its
   border. [[rell-aetris|Rell]] puts the word out to smugglers.
+- S2.46: [[caspian-talon|Caspian]] tells the party that **Amar — [[amir-merillac|Amir Merillac]]** — frequented the parties of his
+  old master, the vampire [[elora-chastain|Elora Chastain]], whose house is near Merillac's manor; see [[find-theo]].
+  No link to the Brood is stated. The party heads for Crownspire first.
 
 ## Open threads
 - What is the Furnace Brood's ultimate goal in probing the uthrel incursion? (They were sent to find if it "left a trace," not established as its cause — per Speak with Dead they do not know who caused it.)

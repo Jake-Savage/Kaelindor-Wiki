@@ -14,7 +14,7 @@ The party encountered it long before they had a name for it. They first met it a
 
 ## What's known
 - **Name and nature.** The Eldryn call it the **uthrel**. When [[trevick|Trevick]] described the "black moss" to the firbolgs at Nameweave, the whole camp erupted in alarm (S2.19-20). [[hesk|Hesk]] later confirmed its nature: not a moss, not alive, hard to detect, and dangerous to everything that lives (S2.21).
-- **Origin in the Feywild.** It entered the [[the-feywild|Feywild]] roughly **900 years ago** and is only now returning to the Material Plane (S2.21). Both the Feywild and the underdark are hyper-fertile places where it grows easily — a point [[shalfay|Shalfay]]'s prophetic books also returned as a "warning against contamination" (S1.04).
+- **Origin in the Feywild.** It was **first noted in the Feywild around 1150** (S2.46; the Eldryn had said roughly 900 years ago in S2.21, and the DM's most recent figure stands) and is only now returning to the Material Plane. Both the Feywild and the underdark are hyper-fertile places where it grows easily — a point [[shalfay|Shalfay]]'s prophetic books also returned as a "warning against contamination" (S1.04).
 - **It drove out the elves.** The uthrel is the reason the elves fled their Feywild homeland; the Eldryn fear it is being eyed as a weapon in the great eastern war ([[the-bleeding-years]]) (S2.21).
 - **How it spreads.** It crosses to the Material Plane carried by travellers over planar crossings. Travel to the Feywild is no longer possible (S2.21). The Eldryn traced one outbreak to the [[the-bright-gate|Bright Gate]] (Thalasyr Eren), an ancient, hidden [[the-horizon-doors|Horizon Door]] that opens onto the Feywild, in the burnt [[the-hallow-burn|Hallow Burn]] — and found its wards had been deliberately tampered with so an outsider could pass through and re-seal them (S2.22).
 - **How to destroy it.** The Eldryn taught the party the method (S2.21): isolate it with **anti-magic wards** to cut off ambient magic; destroy the uthrel itself with **magical fire**; burn its physical fuel with **mundane fire**; avoid the **gas** it releases; then check for spread. The Eldryn contained their own outbreak by burning a ~1km zone of forest and warding off all ambient magic — which is why the forest, the lake, and the [[the-quickened|Quickened]] are starving (S2.20-21).
@@ -31,11 +31,15 @@ The party encountered it long before they had a name for it. They first met it a
   there are connections there are outbreaks. The **Elenfain** wards every entrance in the lands the
   elves hold; the witch speaks of it with fatalism.
 - **Detect Magic does not show it**, and the uthrel-ruined Feywild is dead to magical sense.
+- **First noted around 1150 (S2.46).** The university's histories do not use the name, but describe a **corruption
+  in the Feywild** that drove the elves out and made it impassable — **an alien thing, usually called a plant** —
+  **first noted in accounts around 1150**. Early traveller accounts treat it as **a problem being contained**.
+  This is the **latest figure** and supersedes the ~900 years the Eldryn gave in S2.21.
 
 ## Open questions
 - **Is necromancy why the elves turned to it?** The witch implies so — the one power that can do
   something — but does not say so outright.
-- **How did it enter the Feywild in the first place?** ~900 years ago is established, but the source is unknown to everyone the party has met (S2.21).
+- **How did it enter the Feywild in the first place?** Around 1150 is the latest account (S2.46, replacing the ~900 years of S2.21), but the source is unknown to everyone the party has met.
 - **Who tampered with the [[the-bright-gate|Bright Gate]], and why?** The trail leads to [[hethan-kroll|Hethan Kroll]], the [[the-furnace-brood|Furnace Brood]], and a [[korrathian|Korrathian]] conspiracy — but Kroll himself said his job was only to check "if the incursion left a trace," and the incursion's true purpose is unknown even to him (S2.24). The Bridgemarch cell suicided rather than be taken (S2.26).
 - **What is [[oscar-wicklow|Chancellor Wicklow]] hiding?** Mags and Caspian caught him lying when he denied knowing of the uthrel (S2.26).
 - **Is the uthrel connected to Rell's people?** Rell wonders whether it is "some corruption from the homelands" beyond a [[the-horizon-doors|Horizon Door]], and whether it could be the cause of the [[the-tir-van|Tir'Van]] exodus (Reflections, Rell entry 20).

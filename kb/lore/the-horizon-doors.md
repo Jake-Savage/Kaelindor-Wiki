@@ -25,6 +25,10 @@ The Horizon Doors are artefacts left by an older civilisation that predates the 
   occasion that got [[quintus-perennius|Quintus Perennius]], who commands units around it, into trouble, **something
   actually came through**, though not an army. The soldier does not know what. It is classified, and he was
   shushed by his friends for saying it. See [[the-perennius-affair]].
+- **The First Empire may have begun at the Door (S2.46).** A **widespread theory**, per an antiquarian, has the
+  [[the-first-empire|First Empire]] begin with **people coming through the Horizon Door**, since it appears
+  **fairly fully formed**; against it, **adult dragons are too big**, though some say they could **change
+  shape**. **Many First Empire artefacts** have turned up **in and around Crownspire**.
 
 ## Open questions
 - **Where do the Horizon Doors lead, and can they be redirected?** Rell wonders whether a gate, "with the right knowledge and will, [could] be pointed elsewhere" (Reflections, Rell entry 21).

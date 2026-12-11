@@ -8,7 +8,7 @@ controlled_by: lord-valcarin
 connected_to: [drake-mount, the-mirrowen, offendale]
 status: active
 first_session: S2.28
-last_session: S2.29
+last_session: S2.46
 tags: [kingdom, league, dragons, war-frontier, trevick-homeland]
 summary: A northern League kingdom seated at Drake Mount, historically the realm closest to the dragons; it garrisons the eastern war frontier and effectively controls the Mirrowen.
 ---
@@ -30,6 +30,7 @@ DM-established world facts (S2.28):
 
 ## Events here
 - S2.28: The party travels through Trevaryn en route to [[greywatch]] (narrated time-skip).
+- S2.46: [[burlington-longfoot|Burlington Longfoot]]'s wall-tile fragments came from a **flooded mineshaft in southern Trevaryn** two years ago, which broke through to an **underground lake** and **a submerged complex** thousands of years old.
 
 ## DM notes
 - Kalredor (also heard "Calradore"/"Kelvedore"), south of Trevaryn, is viewed with some suspicion in the League — before the war it was the kingdom most influenced by the elves, holding the main passes across the valley. Its town Mooncross is the Mirrowen's other road connection. Names transcribed from audio; spellings provisional.

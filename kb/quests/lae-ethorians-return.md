@@ -57,6 +57,7 @@ party not to betray him, and her road out was the price of their answer.
 - S2.45: The party reports to Wicklow. The DM clarifies that the place where Lae'ethorian will come out on the
   surface is **a long way from the party**, and that he will not be chasing them. Kroll's map has no mark in
   Kalredor, though one lies quite close to its border.
+- S2.46: Caspian reads that the histories take Lae'ethorian for **dead**, and is glad the party has told Wicklow.
 
 ## Leads / next steps
 - **Mooncross and the Ridgeway.** The party is near the old pass into the elvish lands, in the League's
